@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176B4A">
+  <title>Descubra seu Movimente-se</title>
+  <meta name="description" content="Responda algumas perguntas rápidas e descubra quais projetos do Movimente-se combinam com você.">
+  <link rel="icon" href="https://movimentese.netlify.app/assets/optimized/logo.webp">
+  <link rel="stylesheet" href="css/descubra.css">
+</head>
+<body>
+
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho-interno">
+      <a class="marca" href="index.html" aria-label="Ir para o site do Movimente-se">
+        <img src="assets/optimized/logo.webp" alt="" class="marca-logo" width="44" height="44">
+        <span class="marca-nome">Movimente-se</span>
+      </a>
+      <div class="acoes-cabecalho">
+        <button type="button" id="botao-tema" class="botao-tema"
+                aria-label="Ativar tema escuro" aria-pressed="false">
+          <span class="icone-tema" aria-hidden="true">🌙</span>
+          <span id="texto-tema">Tema escuro</span>
+        </button>
+        <a class="link-voltar-site" href="atividades.html">Ver todas as atividades</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- TELA 1 — APRESENTAÇÃO -->
+    <section id="tela-apresentacao" class="tela ativa" aria-labelledby="titulo-apresentacao">
+      <div class="container apresentacao">
+        <div class="apresentacao-texto">
+          <p class="etiqueta">Extensão gratuita do IF Sudeste MG</p>
+          <h1 id="titulo-apresentacao">Descubra seu Movimente-se</h1>
+          <p class="subtitulo">Encontre atividades que combinam com você!</p>
+          <p class="explicacao">Responda algumas perguntas rápidas sobre seus interesses e descubra quais projetos do Movimente-se podem combinar com seu perfil.</p>
+          <button type="button" id="botao-comecar" class="botao botao-principal">Começar questionário</button>
+        </div>
+        <figure class="apresentacao-foto">
+          <img src="https://movimentese.netlify.app/assets/optimized/Projetos/extensaoif.webp"
+               alt="Participantes do Movimente-se em atividade ao ar livre" width="800" height="600">
+        </figure>
+      </div>
+    </section>
+
+    <!-- TELA 2 — QUESTIONÁRIO -->
+    <section id="tela-questionario" class="tela" aria-labelledby="titulo-pergunta" hidden>
+      <div class="container questionario">
+        <div class="progresso-area">
+          <p id="progresso-texto" class="progresso-texto" aria-live="polite">Pergunta 1 de 5</p>
+          <div class="progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progresso do questionário">
+            <div id="progresso-barra" class="progresso-barra"></div>
+          </div>
+        </div>
+
+        <form id="formulario-pergunta" class="cartao-pergunta" novalidate>
+          <fieldset class="pergunta-conjunto">
+            <legend class="sr-somente">Pergunta do questionário</legend>
+            <h2 id="titulo-pergunta" class="pergunta-titulo" tabindex="-1"></h2>
+            <p id="pergunta-ajuda" class="pergunta-ajuda"></p>
+            <div id="lista-opcoes" class="lista-opcoes"></div>
+          </fieldset>
+        </form>
+
+        <div class="navegacao">
+          <button type="button" id="botao-voltar" class="botao botao-secundario">Voltar</button>
+          <button type="button" id="botao-proxima" class="botao botao-principal" disabled>Próxima</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TELA 3 — RESULTADO -->
+    <section id="tela-resultado" class="tela" aria-labelledby="titulo-resultado" hidden>
+      <div class="container resultado">
+        <header class="resultado-topo">
+          <p class="etiqueta">Seu resultado</p>
+          <h2 id="titulo-resultado" tabindex="-1">Estes projetos combinam com você</h2>
+          <p id="resultado-resumo" class="subtitulo"></p>
+        </header>
+
+        <div id="lista-recomendacoes" class="lista-recomendacoes"></div>
+
+        <aside class="resultado-final">
+          <p class="resultado-final-texto">Gostou das sugestões? Conheça mais sobre o Movimente-se e consulte as informações atualizadas nos nossos canais oficiais.</p>
+          <div class="resultado-acoes">
+            <a class="botao botao-principal" id="botao-ver-recomendacoes" href="atividades.html">Ver minhas atividades recomendadas</a>
+            <button type="button" id="botao-refazer" class="botao botao-secundario">Refazer questionário</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Movimente-se · Extensão do IF Sudeste MG – Campus Cataguases</p>
+      <p class="rodape-nota">Vagas, horários e requisitos podem mudar a cada edição. Consulte sempre os canais oficiais.</p>
+    </div>
+  </footer>
+
+  <script src="js/descubra.js"></script>
+</body>
+</html>
